@@ -1,0 +1,26 @@
+{
+  "candidateId": "9b2fb8d1-2cfc-4d07-a3c9-3e48c5792747",
+  "projectId": "brand-irvine-company-a-real-3682a3",
+  "runId": "24accf5f-2286-4412-911c-4cca9a3393c3",
+  "conversationId": "b5f987ad-c075-437c-889a-16ef8a9ac163",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md after a successful run.",
+    "detectedAt": 1783372496909
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 5149,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3207,
+      "copied": true
+    }
+  ]
+}

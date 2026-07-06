@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "irvine-company-a-real-design-system-mr9ry1u0",
+  "title": "Irvine Company, a real — Design System",
+  "version": "0.1.0",
+  "description": "A reusable, source-backed design-system package. *A coastal California way of living.*",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}
